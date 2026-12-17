@@ -1,7 +1,7 @@
 # Gourav Gupta
 **Software Developer Engineer - 1 (SDE-1) · 3+ yrs**
 
-📍 Indore, India | Open to Backend / Full Stack / Software Engineer roles (Remote India, Delhi NCR, Indore, Chandigarh tricity)
+📍 Indore, India | Open to Backend / Full Stack / Software Engineer roles (Remote/Hybrid, Pan India, any location, any shift)
 
 Software Engineer with 3+ years of experience building distributed REST/GraphQL APIs and event-driven microservices in Node.js, TypeScript, Python, and FastAPI. Currently SDE-1 at Idea Clan (Lookfinity/FabFunnel), owning backend services for ad-tech / product engineering workflows.
 
