@@ -1,7 +1,9 @@
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=220&section=header&text=Gourav%20Gupta&fontSize=46&fontColor=ffffff&animation=fadeIn&desc=Software%20Developer%20Engineer-1%20%7C%20Node.js%20%C2%B7%20Python%20%C2%B7%20GraphQL%20%C2%B7%20FastAPI&descAlignY=72&descSize=16)
+
 # Gourav Gupta
 **Software Developer Engineer - 1 (SDE-1) · 3+ yrs**
 
-📍 Indore, India | Open to Backend / Full Stack / Software Engineer roles (Remote/Hybrid, Pan India, any location, any shift)
+📍 Indore, India | Open to Backend / Full Stack / Software Engineer roles (Remote/Hybrid, Pan India, any location)
 
 Software Engineer with 3+ years of experience building distributed REST/GraphQL APIs and event-driven microservices in Node.js, TypeScript, Python, and FastAPI. Currently SDE-1 at Idea Clan (Lookfinity/FabFunnel), owning backend services for ad-tech / product engineering workflows.
 
