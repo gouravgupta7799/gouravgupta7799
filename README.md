@@ -96,8 +96,17 @@ Proven end-to-end owner of 4+ production services, scaling ad automation to 15K+
 </table>
 
 ## 💼 Experience
-**Idea Clan (Lookfinity/FabFunnel)** — Software Developer Engineer - 1 *(Mar 2024 – Present)*  
-<sub>Ad-Tech / Product Engineering: FB Launch Service, Google/TikTok launchers, UMS, Facebook Warmup Engine, Unified Notification Service, Creative Library & Automated Ingestion/Uploader</sub>
+
+### Idea Clan (Lookfinity / FabFunnel) — Software Developer Engineer - 1
+**Mar 2024 – Present | Ad-Tech / Product Engineering**
+
+- Own 4 production backend services, conduct cross-service PR reviews, mentor 2 junior engineers on GraphQL federation, and build React frontends (Infinity Launch, Warmup dashboard).
+- **FB Launch Service (Meta Ads Automation):** Built 8 automated launch workflows powering 15,000 campaign launches/day; cut launch latency for 100 ads from ~200 to <15 minutes (90%+ reduction) with parallelized orchestration and rollback handling.
+- **UMS (User Management & RBAC):** Architected UMS from scratch as system of record for 1,000+ active users; modeled 25+ PostgreSQL/TypeORM entities and built Redis-backed RBAC cache for 500+ permissions across federated services.
+- **Facebook Warmup Engine:** Built Dockerized Playwright engine for 15-day profile and 7-day ad-account warmup plans with live React dashboard and 30-second R2 audit screenshots.
+- **Unified Notification Service:** Built and maintained Email, Slack, and Telegram alerting processing 10,000+ messages/hour at 99% uptime.
+- **Creative Library & Automated Ingestion:** Built centralized Facebook/TikTok creative storage and automated ~10 GB/day ingestion from Google Drive to Cloudflare R2 with 98% placement accuracy; resolved 78% duplication with unique-creative checks.
+- **AI App Development:** Building Android/iOS apps using AI coding agents (Claude, Codex), from concept to testing and store submission.
 
 ## 🤝 Connect
 <p>
