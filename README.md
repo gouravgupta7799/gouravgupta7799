@@ -14,7 +14,9 @@
 ---
 
 ## 👋 About Me
-Software Engineer with 3+ years of experience building distributed REST/GraphQL APIs and event-driven microservices in Node.js, TypeScript, Python, and FastAPI. Currently SDE-1 at **Idea Clan (Lookfinity/FabFunnel)**, owning backend services for ad-tech / product engineering workflows.
+Software Engineer with 3+ years of experience architecting distributed REST/GraphQL APIs and event-driven microservices in Node.js, TypeScript, Python, and FastAPI. Currently SDE-1 at **Idea Clan (Lookfinity/FabFunnel)**, owning backend services for ad-tech / product engineering workflows.
+
+Proven end-to-end owner of 4+ production services, scaling ad automation to 15K+ daily launches (13x throughput gain) and real-time alerting to 10K+ hourly messages across PostgreSQL, MongoDB, Redis, Kafka, and RabbitMQ. I bring strong system ownership, bottleneck elimination, and AI-native workflows (MCP servers, automation bots, Claude Code, Copilot, Codex) to help product teams ship resilient backend systems faster.
 
 ## 🔌 3rd-Party Integrations
 <p>
