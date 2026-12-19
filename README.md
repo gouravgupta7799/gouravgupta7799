@@ -16,7 +16,7 @@
 ## 👋 About Me
 Software Engineer with 3+ years of experience building distributed REST/GraphQL APIs and event-driven microservices in Node.js, TypeScript, Python, and FastAPI. Currently SDE-1 at **Idea Clan (Lookfinity/FabFunnel)**, owning backend services for ad-tech / product engineering workflows.
 
-## 🔌 Services & Integrations
+## 🔌 3rd-Party Integrations
 - **Meta (Facebook) Ads:** Bulk ad launch automation, campaign workflows, warmup flows, and creative handling.
 - **Google Ads:** Launcher/workflow automation for campaign and ad operations.
 - **TikTok Ads:** Launcher/workflow automation for campaign and ad operations.
