@@ -16,14 +16,15 @@
 ## 👋 About Me
 Software Engineer with 3+ years of experience building distributed REST/GraphQL APIs and event-driven microservices in Node.js, TypeScript, Python, and FastAPI. Currently SDE-1 at **Idea Clan (Lookfinity/FabFunnel)**, owning backend services for ad-tech / product engineering workflows.
 
-## 🚀 Platforms I Work On
-<p>
-  <img src="https://img.shields.io/badge/Meta-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Meta" />
-  <img src="https://img.shields.io/badge/Google%20Ads-4285F4?style=for-the-badge&logo=googleads&logoColor=white" alt="Google Ads" />
-  <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
-  <img src="https://img.shields.io/badge/Cloudflare%20R2-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare R2" />
-  <img src="https://img.shields.io/badge/Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Google Drive" />
-</p>
+## 🔌 Services & Integrations
+- **Meta (Facebook) Ads:** Bulk ad launch automation, campaign workflows, warmup flows, and creative handling.
+- **Google Ads:** Launcher/workflow automation for campaign and ad operations.
+- **TikTok Ads:** Launcher/workflow automation for campaign and ad operations.
+- **Cloudflare R2:** Creative storage (R2 URLs), upload pipeline, and organized asset access.
+- **Google Drive:** Folder/creative fetch and ingestion into R2 for processing.
+- **AWS SES:** Email notifications/alerts for system workflows.
+- **AWS Cognito:** Authentication and user identity management.
+- **AWS S3:** File/storage support for backend services.
 
 ## 💼 What I Work On
 - ⚙️ Own 4 production backend services (Meta ads automation, RBAC/identity, warmup automation, notifications)
