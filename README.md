@@ -61,13 +61,13 @@ Proven end-to-end owner of 4+ production services, scaling ad automation to 15K+
 
 ## 🧰 Tech Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,nodejs,ts,js,fastapi,express,graphql,postgres,mongodb,redis,kafka,rabbitmq,docker,aws,react,git,sentry,postman&perline=9" alt="Tech stack icons" height="96" />
+  <img src="https://skillicons.dev/icons?i=python,nodejs,ts,js,fastapi,express,graphql,postgres,mongodb,redis,kafka,rabbitmq,docker,aws,react,git,sentry,postman&perline=9" alt="Tech stack icons" height="90" />
 </p>
 
 <table>
   <tr>
     <td><b>Languages</b></td>
-    <td>Python, TypeScript, JavaScript, SQL</td>
+    <td>Python, TypeScript, JavaScript</td>
   </tr>
   <tr>
     <td><b>Backend & APIs</b></td>
@@ -82,8 +82,12 @@ Proven end-to-end owner of 4+ production services, scaling ad automation to 15K+
     <td>RabbitMQ, Apache Kafka, Docker, AWS (S3, SES, Cognito), Cloudflare R2</td>
   </tr>
   <tr>
-    <td><b>Frontend & Automation</b></td>
-    <td>React.js, Playwright, MCP, Automation Bots, Gemini API, Claude Code, Copilot, Codex</td>
+    <td><b>Frontend</b></td>
+    <td>React.js</td>
+  </tr>
+  <tr>
+    <td><b>Automation & AI Tools</b></td>
+    <td>Playwright, MCP, Automation Bots, Gemini API, Claude Code, Copilot, Codex</td>
   </tr>
   <tr>
     <td><b>Testing & DevOps</b></td>
