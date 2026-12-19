@@ -61,7 +61,7 @@ Proven end-to-end owner of 4+ production services, scaling ad automation to 15K+
 
 ## 🧰 Tech Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,nodejs,ts,js,fastapi,express,graphql,postgres,mongodb,redis,kafka,rabbitmq,docker,aws,react,git,sentry,postman&perline=9" alt="Tech stack icons" height="90" />
+  <img src="https://skillicons.dev/icons?i=python,nodejs,ts,js,fastapi,express,graphql,postgres,mongodb,redis,kafka,rabbitmq,docker,aws,react,git,sentry,postman&perline=9" alt="Tech stack icons" height="42" />
 </p>
 
 <table>
