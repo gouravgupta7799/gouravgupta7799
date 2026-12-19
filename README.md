@@ -17,6 +17,17 @@
 Software Engineer with 3+ years of experience building distributed REST/GraphQL APIs and event-driven microservices in Node.js, TypeScript, Python, and FastAPI. Currently SDE-1 at **Idea Clan (Lookfinity/FabFunnel)**, owning backend services for ad-tech / product engineering workflows.
 
 ## 🔌 3rd-Party Integrations
+<p>
+  <img src="https://img.shields.io/badge/Meta%20Ads-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Ads" />
+  <img src="https://img.shields.io/badge/Google%20Ads-4285F4?style=for-the-badge&logo=googleads&logoColor=white" alt="Google Ads" />
+  <img src="https://img.shields.io/badge/TikTok%20Ads-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok Ads" />
+  <img src="https://img.shields.io/badge/Cloudflare%20R2-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare R2" />
+  <img src="https://img.shields.io/badge/Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Google Drive" />
+  <img src="https://img.shields.io/badge/AWS%20SES-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS SES" />
+  <img src="https://img.shields.io/badge/AWS%20Cognito-DD344C?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Cognito" />
+  <img src="https://img.shields.io/badge/AWS%20S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" alt="AWS S3" />
+</p>
+
 - **Meta (Facebook) Ads:** Bulk ad launch automation, campaign workflows, warmup flows, and creative handling.
 - **Google Ads:** Launcher/workflow automation for campaign and ad operations.
 - **TikTok Ads:** Launcher/workflow automation for campaign and ad operations.
