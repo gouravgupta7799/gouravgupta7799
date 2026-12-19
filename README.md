@@ -19,15 +19,19 @@ Software Engineer with 3+ years of experience architecting distributed REST/Grap
 Proven end-to-end owner of 4+ production services, scaling ad automation to 15K+ daily launches (13x throughput gain) and real-time alerting to 10K+ hourly messages across PostgreSQL, MongoDB, Redis, Kafka, and RabbitMQ. I bring strong system ownership, bottleneck elimination, and AI-native workflows (MCP servers, automation bots, Claude Code, Copilot, Codex) to help product teams ship resilient backend systems faster.
 
 ## 🔌 3rd-Party Integrations
-<p>
-  <img src="https://img.shields.io/badge/Meta%20Ads-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Ads" />
-  <img src="https://img.shields.io/badge/Google%20Ads-4285F4?style=for-the-badge&logo=googleads&logoColor=white" alt="Google Ads" />
-  <img src="https://img.shields.io/badge/TikTok%20Ads-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok Ads" />
-  <img src="https://img.shields.io/badge/Cloudflare%20R2-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare R2" />
-  <img src="https://img.shields.io/badge/Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Google Drive" />
-  <img src="https://img.shields.io/badge/AWS%20SES-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS SES" />
-  <img src="https://img.shields.io/badge/AWS%20Cognito-DD344C?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Cognito" />
-  <img src="https://img.shields.io/badge/AWS%20S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" alt="AWS S3" />
+<p align="center">
+  <a href="https://www.meta.com/"><img src="https://cdn.simpleicons.org/meta/0866FF" height="48" alt="Meta" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://ads.google.com/"><img src="https://cdn.simpleicons.org/googleads/4285F4" height="48" alt="Google Ads" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.tiktok.com/"><img src="https://cdn.simpleicons.org/tiktok/000000" height="48" alt="TikTok" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.cloudflare.com/developer-platform/r2/"><img src="https://cdn.simpleicons.org/cloudflare/F38020" height="48" alt="Cloudflare R2" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://drive.google.com/"><img src="https://cdn.simpleicons.org/googledrive/4285F4" height="48" alt="Google Drive" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://aws.amazon.com/ses/"><img src="https://cdn.simpleicons.org/amazonsimpleemailservice/DD344C" height="48" alt="AWS SES" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://aws.amazon.com/cognito/"><img src="https://cdn.simpleicons.org/amazoncognito/DD344C" height="48" alt="AWS Cognito" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://aws.amazon.com/s3/"><img src="https://cdn.simpleicons.org/amazons3/569A31" height="48" alt="AWS S3" /></a>
+</p>
+
+<p align="center">
+  <sub>Meta Ads &nbsp;•&nbsp; Google Ads &nbsp;•&nbsp; TikTok Ads &nbsp;•&nbsp; Cloudflare R2 &nbsp;•&nbsp; Google Drive &nbsp;•&nbsp; AWS SES &nbsp;•&nbsp; AWS Cognito &nbsp;•&nbsp; AWS S3</sub>
 </p>
 
 - **Meta (Facebook) Ads:** Bulk ad launch automation, campaign workflows, warmup flows, and creative handling.
