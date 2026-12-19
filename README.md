@@ -20,18 +20,16 @@ Proven end-to-end owner of 4+ production services, scaling ad automation to 15K+
 
 ## 🔌 3rd-Party Integrations
 <p align="center">
-  <a href="https://www.meta.com/"><img src="https://cdn.simpleicons.org/meta/0866FF" height="48" alt="Meta" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://ads.google.com/"><img src="https://cdn.simpleicons.org/googleads/4285F4" height="48" alt="Google Ads" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.tiktok.com/"><img src="https://cdn.simpleicons.org/tiktok/000000" height="48" alt="TikTok" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.cloudflare.com/developer-platform/r2/"><img src="https://cdn.simpleicons.org/cloudflare/F38020" height="48" alt="Cloudflare R2" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://drive.google.com/"><img src="https://cdn.simpleicons.org/googledrive/4285F4" height="48" alt="Google Drive" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://aws.amazon.com/ses/"><img src="https://cdn.simpleicons.org/amazonsimpleemailservice/DD344C" height="48" alt="AWS SES" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://aws.amazon.com/cognito/"><img src="https://cdn.simpleicons.org/amazoncognito/DD344C" height="48" alt="AWS Cognito" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://aws.amazon.com/s3/"><img src="https://cdn.simpleicons.org/amazons3/569A31" height="48" alt="AWS S3" /></a>
+  <a href="https://www.meta.com/business/ads"><img src="https://cdn.simpleicons.org/meta/0866FF" height="34" alt="Meta" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://ads.google.com/"><img src="https://cdn.simpleicons.org/googleads/4285F4" height="34" alt="Google Ads" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://ads.tiktok.com/"><img src="https://cdn.simpleicons.org/tiktok/000000" height="34" alt="TikTok" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.cloudflare.com/developer-platform/r2/"><img src="https://cdn.simpleicons.org/cloudflare/F38020" height="34" alt="Cloudflare R2" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://drive.google.com/"><img src="https://cdn.simpleicons.org/googledrive/4285F4" height="34" alt="Google Drive" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://aws.amazon.com/"><img src="https://skillicons.dev/icons?i=aws" height="34" alt="AWS" /></a>
 </p>
 
 <p align="center">
-  <sub>Meta Ads &nbsp;•&nbsp; Google Ads &nbsp;•&nbsp; TikTok Ads &nbsp;•&nbsp; Cloudflare R2 &nbsp;•&nbsp; Google Drive &nbsp;•&nbsp; AWS SES &nbsp;•&nbsp; AWS Cognito &nbsp;•&nbsp; AWS S3</sub>
+  <sub>Meta Ads &nbsp;•&nbsp; Google Ads &nbsp;•&nbsp; TikTok Ads &nbsp;•&nbsp; Cloudflare R2 &nbsp;•&nbsp; Google Drive &nbsp;•&nbsp; AWS (SES, Cognito, S3)</sub>
 </p>
 
 - **Meta (Facebook) Ads:** Bulk ad launch automation, campaign workflows, warmup flows, and creative handling.
